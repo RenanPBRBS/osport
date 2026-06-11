@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PixelPort OS</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="desktop" role="main" aria-label="Área de trabalho do PixelPort OS">
+      <button class="desktop-icon" type="button" aria-label="Abrir Sobre Mim" data-open-app="about">
+        <img class="icon-box" src="images/icons/aboutme.png" alt="" aria-hidden="true" />
+        <span class="icon-label">Sobre Mim.exe</span>
+      </button>
+
+      <button class="desktop-icon" type="button" aria-label="Abrir Projetos" data-open-app="projects">
+        <span class="icon-box icon-box-projects" aria-hidden="true"></span>
+        <span class="icon-label">Projetos.exe</span>
+      </button>
+
+      <section
+        class="window app-window"
+        id="aboutWindow"
+        aria-label="Janela Sobre Mim"
+        data-app-id="about"
+        data-app-name="Sobre Mim.exe"
+      >
+        <div class="titlebar" id="aboutWindowTitlebar">
+          <span class="title">Sobre Mim</span>
+          <div class="window-controls" aria-label="Controles da janela">
+            <button class="window-control window-minimize" type="button" aria-label="Minimizar janela"></button>
+            <button class="window-control window-maximize" type="button" aria-label="Maximizar janela"></button>
+            <button class="window-control window-close" type="button" aria-label="Fechar janela"></button>
+          </div>
+        </div>
+        <div class="content">
+          <article class="about-card" aria-label="Cartão de apresentação">
+            <img class="about-photo" src="images/misc/me.png" alt="Foto de Renan Candim" />
+            <div class="about-meta">
+              <h2 class="about-name">&gt; Renan Candim</h2>
+              <p class="about-role">Data Analyst | Análise e Desenvolvimento de Sistemas | SQL | Python | Power BI</p>
+              <span class="about-tag">Disponível para vagas</span>
+            </div>
+          </article>
+
+          <article class="python-card" aria-label="Cartão estilo Python">
+            <p class="python-line"><span class="py-var">perfil</span> <span class="py-op">=</span> <span class="py-brace">{</span></p>
+            <p class="python-line"><span class="py-indent">&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="py-key">"name"</span><span class="py-colon">:</span> <span class="py-value">"Renan Candim"</span><span class="py-comma">,</span></p>
+            <p class="python-line">
+              <span class="py-indent">&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="py-key">"passion"</span><span class="py-colon">:</span>
+              <span class="py-value">"Amo tudo sobre tecnologia e adoro estudar"</span><span class="py-comma">,</span>
+            </p>
+            <p class="python-line"><span class="py-indent">&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="py-key">"type"</span><span class="py-colon">:</span> <span class="py-value">"CLT/Presencial/Remoto"</span></p>
+            <p class="python-line"><span class="py-brace">}</span></p>
+          </article>
+
+          <section class="education-grid" aria-label="Formação acadêmica">
+            <article class="education-card">
+              <div class="education-meta">
+                <span class="education-tag">Cursando</span>
+                <span class="education-school">Faculdade Descomplica</span>
+                <span class="education-date">2024</span>
+              </div>
+              <h3 class="education-title">Análise e Desenvolvimento de Sistemas</h3>
+              <p class="education-note">// graduação em andamento</p>
+            </article>
+
+            <article class="education-card">
+              <div class="education-meta">
+                <span class="education-tag">Cursando</span>
+                <span class="education-school">Faculdade Descomplica</span>
+                <span class="education-date">2026</span>
+              </div>
+              <h3 class="education-title">Engenharia de Software</h3>
+              <p class="education-note">// graduação em andamento</p>
+            </article>
+          </section>
+
+          <section class="tech-stack" aria-label="Tecnologias dominadas">
+            <img class="tech-icon" src="images/tags/html.png" alt="HTML" />
+            <img class="tech-icon" src="images/tags/css.png" alt="CSS" />
+            <img class="tech-icon" src="images/tags/js.png" alt="JavaScript" />
+            <img class="tech-icon" src="images/tags/ts.webp" alt="TypeScript" />
+            <img class="tech-icon" src="images/tags/react.webp" alt="React" />
+            <img class="tech-icon" src="images/tags/nodejs.webp" alt="Node.js" />
+            <img class="tech-icon" src="images/tags/python.webp" alt="Python" />
+            <img class="tech-icon" src="images/tags/mysql.webp" alt="MySQL" />
+            <img class="tech-icon" src="images/tags/git.webp" alt="Git" />
+          </section>
+
+        </div>
+      </section>
+
+      <section
+        class="window app-window projects-window"
+        id="projectsWindow"
+        aria-label="Janela Projetos"
+        data-app-id="projects"
+        data-app-name="Projetos.exe"
+        hidden
+      >
+        <div class="titlebar">
+          <span class="title">Projetos</span>
+          <div class="window-controls" aria-label="Controles da janela">
+            <button class="window-control window-minimize" type="button" aria-label="Minimizar janela"></button>
+            <button class="window-control window-maximize" type="button" aria-label="Maximizar janela"></button>
+            <button class="window-control window-close" type="button" aria-label="Fechar janela"></button>
+          </div>
+        </div>
+        <div class="content">
+          <section class="projects-grid" aria-label="Lista de projetos">
+            <article class="project-card">
+              <span class="project-tag">Em desenvolvimento</span>
+              <h3 class="project-title">PixelPort OS</h3>
+              <p class="project-text">Portfolio interativo em estilo sistema operacional pixel art.</p>
+            </article>
+            <article class="project-card">
+              <span class="project-tag">Em breve</span>
+              <h3 class="project-title">Dashboard Analytics</h3>
+              <p class="project-text">Visuais e insights com Python, SQL e Power BI.</p>
+            </article>
+            <article class="project-card">
+              <span class="project-tag">Em breve</span>
+              <h3 class="project-title">API Node.js</h3>
+              <p class="project-text">Serviço backend com autenticação e integração de dados.</p>
+            </article>
+          </section>
+        </div>
+      </section>
+
+      <nav class="start-menu" id="startMenu" aria-label="Menu iniciar" hidden>
+        <header class="start-menu-header">PixelPort OS</header>
+        <button class="start-item" type="button" data-open-app="about">Abrir Sobre Mim</button>
+        <button class="start-item" type="button" data-open-app="projects">Abrir Projetos.exe</button>
+      </nav>
+
+      <footer class="taskbar" aria-label="Barra de tarefas">
+        <div class="start-slot">
+          <button class="start-button" id="startButton" type="button" aria-expanded="false" aria-controls="startMenu">
+            <span class="sr-only">Iniciar</span>
+          </button>
+        </div>
+        <div class="taskbar-apps" id="taskbarApps"></div>
+        <div class="clock" id="clock" aria-label="Relógio do sistema">00:00</div>
+      </footer>
+    </main>
+
+    <div class="pixel-cursor" id="pixelCursor" aria-hidden="true"></div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
